@@ -1,0 +1,15 @@
+{
+  "name": "photography-studio-booking",
+  "version": "1.0.0",
+  "description": "Photography Studio Booking \u2014 Packages, clients and shoots",
+  "author": "Aariz Rafi",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
